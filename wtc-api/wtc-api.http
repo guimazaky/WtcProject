@@ -1,0 +1,73 @@
+@wtc_api_HostAddress = http://localhost:5030
+@token = cole_o_token_aqui
+
+GET {{wtc_api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+POST {{wtc_api_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Operador WTC",
+  "phone": "11999990001",
+  "email": "operador.teste@wtc.com",
+  "password": "senha12345",
+  "confirmPassword": "senha12345",
+  "role": "operador"
+}
+
+###
+
+POST {{wtc_api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "operador.teste@wtc.com",
+  "password": "senha12345"
+}
+
+###
+
+POST {{wtc_api_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Cliente WTC",
+  "phone": "11999990002",
+  "email": "cliente.teste@wtc.com",
+  "password": "senha12345",
+  "confirmPassword": "senha12345",
+  "role": "cliente"
+}
+
+###
+
+POST {{wtc_api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "cliente.teste@wtc.com",
+  "password": "senha12345"
+}
+
+###
+
+GET {{wtc_api_HostAddress}}/api/auth/me
+Authorization: Bearer {{token}}
+Accept: application/json
+
+###
+
+GET {{wtc_api_HostAddress}}/api/auth/operador
+Authorization: Bearer {{token}}
+Accept: application/json
+
+###
+
+GET {{wtc_api_HostAddress}}/api/auth/cliente
+Authorization: Bearer {{token}}
+Accept: application/json
+
+###

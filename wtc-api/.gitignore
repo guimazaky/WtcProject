@@ -1,0 +1,13 @@
+bin/
+obj/
+.build/
+.local/
+.dotnet-appdata/
+.docker-config/
+.data-protection-keys/
+.gitconfig
+logs/
+
+*.user
+*.suo
+*.log

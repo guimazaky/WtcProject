@@ -1,0 +1,17 @@
+services:
+  mongodb:
+    image: mongo:7.0
+    platform: linux/amd64
+    container_name: wtc-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: wtc
+      MONGO_INITDB_ROOT_PASSWORD: wtc_dev_password
+      MONGO_INITDB_DATABASE: wtc
+    volumes:
+      - mongodb_data:/data/db
+
+volumes:
+  mongodb_data:

@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# .NET
+bin/
+obj/
+.build/
+.build-check/
+.local/
+.dotnet-appdata/
+.data-protection-keys/
+*.user
+*.suo
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# Native generated folders
+ios/
+android/
+
+# Secrets and certificates
+*.pem
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
